@@ -1,0 +1,6 @@
+{
+  "name": "Fieldboard",
+  "description": "Mobile-first adaptive card deck with breakpoint layouts, touch swipe gestures, pointer hover adaptations, and accessible client-side validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
